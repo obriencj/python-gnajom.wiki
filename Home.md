@@ -1,0 +1,1 @@
+This is a placeholder for more formal documentation (probably in Sphinx eventually).
